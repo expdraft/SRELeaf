@@ -1,0 +1,264 @@
+{
+  "totalQueries" : 36,
+  "totalChunks" : 9,
+  "lexicalTop1Hits" : 34,
+  "lexicalTop1Rate" : 0.9444,
+  "lexicalMrr" : 0.9676,
+  "onnxTop1Hits" : 34,
+  "onnxTop1Rate" : 0.9444,
+  "onnxMrr" : 0.963,
+  "avgOnnxLatencyMs" : 143.6667,
+  "details" : [ {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S1",
+    "id" : "ONNX-01",
+    "topOnnxScore" : 6.953447341918945
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S1",
+    "id" : "ONNX-02",
+    "topOnnxScore" : 6.225001811981201
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S1",
+    "id" : "ONNX-03",
+    "topOnnxScore" : 5.155577182769775
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S2",
+    "id" : "ONNX-04",
+    "topOnnxScore" : 8.255722999572754
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S2",
+    "id" : "ONNX-05",
+    "topOnnxScore" : 8.118931770324707
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S2",
+    "id" : "ONNX-06",
+    "topOnnxScore" : 6.395766735076904
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "order-gateway-runbook.md#S3",
+    "id" : "ONNX-07",
+    "topOnnxScore" : 8.542234420776367
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 4,
+    "expected" : "order-gateway-runbook.md#S3",
+    "id" : "ONNX-08",
+    "topOnnxScore" : 7.055102825164795
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 5,
+    "expected" : "order-gateway-runbook.md#S3",
+    "id" : "ONNX-09",
+    "topOnnxScore" : 7.362063407897949
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S1",
+    "id" : "ONNX-10",
+    "topOnnxScore" : 8.44211483001709
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S1",
+    "id" : "ONNX-11",
+    "topOnnxScore" : 6.361543655395508
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S1",
+    "id" : "ONNX-12",
+    "topOnnxScore" : 8.33553695678711
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S2",
+    "id" : "ONNX-13",
+    "topOnnxScore" : 8.21640682220459
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S2",
+    "id" : "ONNX-14",
+    "topOnnxScore" : 7.597999572753906
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S2",
+    "id" : "ONNX-15",
+    "topOnnxScore" : 8.482098579406738
+  }, {
+    "lexicalRank" : 3,
+    "onnxRank" : 2,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S3",
+    "id" : "ONNX-16",
+    "topOnnxScore" : 8.643094062805176
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "payment-db-migration-spec.md#S3",
+    "id" : "ONNX-17",
+    "topOnnxScore" : 8.371459007263184
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 5,
+    "expected" : "payment-db-migration-spec.md#S3",
+    "id" : "ONNX-18",
+    "topOnnxScore" : 8.346414566040039
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S1",
+    "id" : "ONNX-19",
+    "topOnnxScore" : 7.080601692199707
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S1",
+    "id" : "ONNX-20",
+    "topOnnxScore" : 8.272221565246582
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 5,
+    "expected" : "k8s-release-alert-manual.md#S1",
+    "id" : "ONNX-21",
+    "topOnnxScore" : 3.502424716949463
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S2",
+    "id" : "ONNX-22",
+    "topOnnxScore" : 8.330039978027344
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S2",
+    "id" : "ONNX-23",
+    "topOnnxScore" : 8.404609680175781
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 4,
+    "expected" : "k8s-release-alert-manual.md#S2",
+    "id" : "ONNX-24",
+    "topOnnxScore" : 6.457887649536133
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S3",
+    "id" : "ONNX-25",
+    "topOnnxScore" : 8.378107070922852
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S3",
+    "id" : "ONNX-26",
+    "topOnnxScore" : 8.169940948486328
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 5,
+    "expected" : "k8s-release-alert-manual.md#S3",
+    "id" : "ONNX-27",
+    "topOnnxScore" : 6.141770362854004
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "order-gateway-runbook.md#S1",
+    "id" : "ONNX-28",
+    "topOnnxScore" : 6.988352298736572
+  }, {
+    "lexicalRank" : 2,
+    "onnxRank" : 6,
+    "candidateCount" : 9,
+    "expected" : "order-gateway-runbook.md#S2",
+    "id" : "ONNX-29",
+    "topOnnxScore" : 5.530909538269043
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "payment-db-migration-spec.md#S1",
+    "id" : "ONNX-30",
+    "topOnnxScore" : 5.94547700881958
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "payment-db-migration-spec.md#S2",
+    "id" : "ONNX-31",
+    "topOnnxScore" : 6.211845397949219
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "payment-db-migration-spec.md#S3",
+    "id" : "ONNX-32",
+    "topOnnxScore" : 6.257272243499756
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "k8s-release-alert-manual.md#S3",
+    "id" : "ONNX-33",
+    "topOnnxScore" : 4.965816497802734
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 3,
+    "expected" : "k8s-release-alert-manual.md#S2",
+    "id" : "ONNX-34",
+    "topOnnxScore" : 4.896838665008545
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "k8s-release-alert-manual.md#S1",
+    "id" : "ONNX-35",
+    "topOnnxScore" : 7.850307464599609
+  }, {
+    "lexicalRank" : 1,
+    "onnxRank" : 1,
+    "candidateCount" : 1,
+    "expected" : "order-gateway-runbook.md#S3",
+    "id" : "ONNX-36",
+    "topOnnxScore" : 5.9628705978393555
+  } ]
+}
